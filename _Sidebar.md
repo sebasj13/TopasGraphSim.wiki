@@ -1,6 +1,6 @@
 # TopasGraphSim Docs
 
-## General
+**General**
 
 * [[Home|Home]]
 * [[Installation|Installation]]
