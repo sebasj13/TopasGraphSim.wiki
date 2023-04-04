@@ -3,8 +3,15 @@
 TopasGraphSim is built entirely using Python. The current minimum version is Python3.10.
 
 The following packages are used:
-
-
+* numpy
+* matplotlib 
+* Pillow 
+* pynput
+* python-opencv 
+* python-tkdnd
+* requests 
+* scipy 
+* topas2numpy
 
 ## The Easy Way
 
