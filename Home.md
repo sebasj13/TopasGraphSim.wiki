@@ -6,4 +6,6 @@ The various features of TopasGraphSim will be explained here. Please feel free t
 
 If something is not working as intended, or you suspect a bug, please create an [Issue](https://github.com/sebasj13/TopasGraphSim/issues).
 
+I built this software to meet my needs when it comes to the analysis of TOPASMC-simulations - they may be different from yours! Please reach out if you have any suggestions, I'm constantly working to improve the performance, functionality, and UI-design!
+
 
