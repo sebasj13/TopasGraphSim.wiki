@@ -1,1 +1,1 @@
-TopasGraphSim
+TopasGraphSim is distributed under the MIT licence. Therefore, all code is free to use and change as you please. If you use TopasGraphSim for your publication, please cite the software using the provided [citation](https://github.com/sebasj13/TopasGraphSim/blob/main/CITATION.cff).
