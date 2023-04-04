@@ -1,3 +1,3 @@
 # TopasGraphSim Docs
 
-* [Home]("")
+* [[Home|Home]]
