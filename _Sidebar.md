@@ -6,4 +6,4 @@
 * [[Installation|Installation]]
 * [[Licence|Licence]]
 
-**Loading Data**
+**Using TopasGraphSim**
