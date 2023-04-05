@@ -11,3 +11,6 @@
 * [[Language and Theme|Languane and Theme]]
 * [[Loading Data|Loading Data]]
 * [[Default Settings|Default Settings]]
+
+**Features**
+* [[Adjusting the Graph Layout|Adjusting the Graph Layout]]
