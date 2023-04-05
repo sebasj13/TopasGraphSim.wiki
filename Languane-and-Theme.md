@@ -1,4 +1,4 @@
-#### Language Selection
+#### <u>Language Selection</u>
 
 TopasGraphSim is currently availabe in english and in german. To switch between the languages, visit the menubar, then File and Language.
 
@@ -6,7 +6,7 @@ TopasGraphSim is currently availabe in english and in german. To switch between 
 
 After changing your language, you will be promted to restart the program. On the next startup, your language will have changed.
 
-#### Theme Selection
+#### <u>Theme Selection</u>
 
 You can use TopasGraphSim in light or in dark mode. To switch the theme, visit the menubar, the View and Color Scheme.
 
