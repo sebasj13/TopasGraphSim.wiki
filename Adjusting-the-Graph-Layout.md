@@ -14,6 +14,8 @@ One you have loaded some data, you will be able to change all visible labels of 
 
 Under the <b>Data section</b> of the options menu, you will find all included data in the lower box. To change the plotting order, select the desired data, and use the up- and down-arrows below. Here, you can also remove a plot by selecting it, and clicking the "X" button.
 
+#### Using the Navigation Bar
+
 #### Adjusting the Grid and Legend
 
 These options are availabe to you in the <b>Data section</b> of the options menu. Use the check box to select or deselect the option, and change the grid size or legend location by selecting the desired value from the adjacent drop-down menu.
