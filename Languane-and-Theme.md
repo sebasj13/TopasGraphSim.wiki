@@ -8,4 +8,6 @@ After changing your language, you will be promted to restart the program. On the
 
 #### Theme Selection
 
+You can use TopasGraphSim in light or in dark mode. To switch the theme, visit the menubar, the View and Color Scheme.
 
+< img src="https://user-images.githubusercontent.com/87897942/230021078-f37585a4-8cc0-458e-bc45-2fcfaf8b7c5b.png" width="480" height="320"/>
