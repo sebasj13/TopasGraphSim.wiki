@@ -14,3 +14,4 @@
 
 **Features**
 * [[Adjusting the Graph Layout|Adjusting the Graph Layout]]
+* [[Adjusting a Plot|Adjusting a Plot]]
