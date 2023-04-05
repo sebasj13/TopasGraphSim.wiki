@@ -7,5 +7,5 @@
 * [[Licence|Licence]]
 
 **Using TopasGraphSim**
-+ [[Supported Formats|Supported Formats]]
+* [[Supported Formats|Supported Formats]]
 * [[Loading Data|Loading Data]]
