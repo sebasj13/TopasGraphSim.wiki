@@ -14,9 +14,9 @@
 
 **Features**
 * [[The Tab System|The Tab System]]
+* [[Parameters|Parameters]]
 * [[Adjusting a Plot|Adjusting a Plot]]
 * [[Scaling and Shifting|Scaling and Shifting]]
 * [[Adjusting the Graph Layout|Adjusting the Graph Layout]]
-* [[Parameters|Parameters]]
 * [[Comparing Datasets|Comparing Datasets]]
 
