@@ -1,18 +1,18 @@
 After opening TopasGraphSim, you have three options to load your data. For an overview of the supported formats, please visit the [[Supported Formats|Supported Formats]] section.
 
-#### Drag-And-Drop
+#### <u>Drag-And-Drop</u>
 
 The first option is also the simplest - simply select your file (or files), and drag it into the TopasGraphSim window!
 
 <img src="https://user-images.githubusercontent.com/87897942/230002480-b50aa72d-e640-4350-895d-a7bbeb4790d1.gif" width="480" height="320" />
 
-#### Menubar
+#### <u>Menubar</u>
 
 In the menubar, select File. Then, select "Load simulation", or "Load measurement".
 
 <img src="https://user-images.githubusercontent.com/87897942/230015089-463a9957-9bd9-4c4c-aa27-ab7f8ed15e06.png" width="480" height="320" />
 
-#### New Tab
+#### <u>New Tab</u>
 
 In the menubar, select View, and then Tabs. From there, you can create a new tab.
 <img src="https://user-images.githubusercontent.com/87897942/230020120-ca6e4b1b-7f92-4e44-a464-dad9c0f8312b.png" width="960" height="320" />
