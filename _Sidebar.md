@@ -13,6 +13,7 @@
 * [[Default Settings|Default Settings]]
 
 **Features**
+* [[The Tab System|The Tab System]]
 * [[Adjusting a Plot|Adjusting a Plot]]
 * [[Adjusting the Graph Layout|Adjusting the Graph Layout]]
 
