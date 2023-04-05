@@ -2,7 +2,22 @@ After opening TopasGraphSim, you have three options to load your data. For an ov
 
 #### Drag-And-Drop
 
+The first option is also the simplest - simply select your file (or files), and drag it into the TopasGraphSim window!
+
+<img src="https://user-images.githubusercontent.com/87897942/230002480-b50aa72d-e640-4350-895d-a7bbeb4790d1.gif" width="480" height="320" />
+
 #### Menubar
 
+In the menubar, select File. Then, select "Load simulation", or "Load measurement".
+
+![file](https://user-images.githubusercontent.com/87897942/230015089-463a9957-9bd9-4c4c-aa27-ab7f8ed15e06.png)
+
 #### New Tab
+
+In the menubar, select View, and then Tabs. From there, you can create a new tab.
+
+![newtab](https://user-images.githubusercontent.com/87897942/230015423-407b2bb7-8329-48ac-9437-d0e92ae32bda.png)
+
+After naming the tab, click the "Load simulation" or "Load measurement" button under the Data tab of the options.
+
 
