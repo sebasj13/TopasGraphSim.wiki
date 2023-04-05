@@ -1,0 +1,1 @@
+If you would like to start TopasGraphSim without the use of the command line, you can achieve this in the following manner:
