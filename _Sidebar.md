@@ -5,6 +5,7 @@
 * [[Home|Home]]
 * [[Installation|Installation]]
 * [[Licence|Licence]]
+* [[Desktop Shortcut|Desktop Shortcut]]
 
 **Using TopasGraphSim**
 * [[Supported Formats|Supported Formats]]
