@@ -13,5 +13,6 @@
 * [[Default Settings|Default Settings]]
 
 **Features**
-* [[Adjusting the Graph Layout|Adjusting the Graph Layout]]
 * [[Adjusting a Plot|Adjusting a Plot]]
+* [[Adjusting the Graph Layout|Adjusting the Graph Layout]]
+
