@@ -15,13 +15,7 @@ In the menubar, select File. Then, select "Load simulation", or "Load measuremen
 #### New Tab
 
 In the menubar, select View, and then Tabs. From there, you can create a new tab.
-<p align = "left">
-   <img src="https://user-images.githubusercontent.com/87897942/230015423-407b2bb7-8329-48ac-9437-d0e92ae32bda.png" width="480" height="320" />  
-   <img src ="https://user-images.githubusercontent.com/87897942/230017896-45d185d8-1588-454b-b0d8-e48af3e7f135.png" width="480" height="320" />
-</p>
-
-
-
+<img src="https://user-images.githubusercontent.com/87897942/230020120-ca6e4b1b-7f92-4e44-a464-dad9c0f8312b.png" width="960" height="320" />
 
 After naming the tab, click the "Load simulation" or "Load measurement" button under the Data tab of the options.
 
