@@ -1,4 +1,4 @@
-#### Styling a plot
+#### <u>Styling a plot</u>
 
 Several customization options are available here. You can:
 
