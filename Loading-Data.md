@@ -19,7 +19,7 @@ In the menubar, select View, and then Tabs. From there, you can create a new tab
 
 After naming the tab, click the "Load simulation" or "Load measurement" button under the Data tab of the options.
 
-#### Adding Data to a Tab
+#### <u>Adding Data to a Tab</u>
 
 The tab structure of TopasGraphSim means you can have many simulations of different types open at once. If you want your data to be seperate, simply create a new tab and add the data there, or append it to an existing tab for comparisons.
 
