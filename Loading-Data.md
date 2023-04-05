@@ -10,13 +10,13 @@ The first option is also the simplest - simply select your file (or files), and 
 
 In the menubar, select File. Then, select "Load simulation", or "Load measurement".
 
-![file](https://user-images.githubusercontent.com/87897942/230015089-463a9957-9bd9-4c4c-aa27-ab7f8ed15e06.png)
+<img src="https://user-images.githubusercontent.com/87897942/230015089-463a9957-9bd9-4c4c-aa27-ab7f8ed15e06.png" width="480" height="320" />
 
 #### New Tab
 
 In the menubar, select View, and then Tabs. From there, you can create a new tab.
 
-![newtab](https://user-images.githubusercontent.com/87897942/230015423-407b2bb7-8329-48ac-9437-d0e92ae32bda.png)
+<img src="https://user-images.githubusercontent.com/87897942/230015423-407b2bb7-8329-48ac-9437-d0e92ae32bda.png" width="480" height="320" />
 
 After naming the tab, click the "Load simulation" or "Load measurement" button under the Data tab of the options.
 
