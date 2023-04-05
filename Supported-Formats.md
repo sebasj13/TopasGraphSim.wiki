@@ -1,4 +1,4 @@
-## TOPASMC
+#### TOPASMC
 
 TopasGraphSim is layed out to visualize as much useful information about your simulations as possible. However, its use case is currently limited to line doses and spectral data only. Your scorer may only be binned in one dimension, otherwise the format is not supported. 
 Therefore, I recommend specifying the output of your scorers as follows:
@@ -10,7 +10,7 @@ The standard deviation and the histories are used to display error bars on your 
 
 The header of histogram simulations, binned for example by energy, is read out to specify the binning.
 
-## MEPHYSTO mc<sup>2</sup>
+#### MEPHYSTO mc<sup>2</sup>
 
 TopasGraphSim supports measurements made with the PTW Dosimetry software. I am working on supporting all possible setups here - in case your files won't load, please provide me with an example, and I will try to add support for your specific case.
 
