@@ -24,6 +24,8 @@ Then, save the file as [..]/topasgraphsim.vbs. Again, make sure to select "All" 
 
 #### <u>3. Create a Shortcut</u>
 
+Right click the newly created .vbs file and create a shortcut. You can also change the icon of the shortcut to the TopasGraphSim icon. It is located in the package data of TopasGraphSim under src/resources/images/icon.ico.
 
+Finally, move the shortcut to your desktop!
 
 
