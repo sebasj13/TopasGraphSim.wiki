@@ -1,5 +1,9 @@
 After opening TopasGraphSim, you have three options to load your data. For an overview of the supported formats, please visit the [[Supported Formats|Supported Formats]] section.
 
+#### <u>Adding Data to a Tab</u>
+
+The tab structure of TopasGraphSim means you can have many simulations of different types open at once. If you want your data to be seperate, simply create a new tab and add the data there, or append it to an existing tab for comparisons. All options below can be used aswell.
+
 #### <u>Drag-And-Drop</u>
 
 The first option is also the simplest - simply select your file (or files), and drag it into the TopasGraphSim window!
@@ -19,8 +23,15 @@ In the menubar, select View, and then Tabs. From there, you can create a new tab
 
 After naming the tab, click the "Load simulation" or "Load measurement" button under the Data tab of the options.
 
-#### <u>Adding Data to a Tab</u>
+#### <u>From the Command Line</u>
 
-The tab structure of TopasGraphSim means you can have many simulations of different types open at once. If you want your data to be seperate, simply create a new tab and add the data there, or append it to an existing tab for comparisons.
+If you want to start TopasGraphSim with data preloaded from the command line, simply supply the path (or paths) to the dataset as an argument:
+
+```console
+python -m topasgraphsim <path-to-your-dataset1> <path-to-your-dataset2>
+```
+ 
+
+
 
 
