@@ -2,3 +2,7 @@ After opening TopasGraphSim, you have three options to load your data. For an ov
 
 #### Drag-And-Drop
 
+#### Menubar
+
+#### New Tab
+
