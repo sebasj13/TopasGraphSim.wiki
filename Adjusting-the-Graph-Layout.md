@@ -1,0 +1,32 @@
+You have several options available to you to customize the graph layout to your liking. These include:
+
+* Changing the graph title
+* Changing the axis labels
+* Changing the shown gridlines (None, Large, Small)
+* Including a legend (placement can be customized)
+
+#### Adjusting the Graph Labels
+
+One you have loaded some data, you will be able to change all visible labels of the graph. To do so, visit the <b>Settings section</b> of the options menu. You will find the settings in the <b>Graph settings</b> section. Then change the corresponding labels by replacing or editing the text, and confirming with the adjacent button.
+
+#### Adjusting the Grid and Legend
+
+These options are availabe to you in the <b>Data section</b> of the options menu. Use the check box to select or deselect the option, and change the grid size or legend location by selecting the desired value from the adjacent drop-down menu.
+
+Available grid sizes:
+
+* Large grid lines
+* Large and small grid lines
+
+Available legend locations:
+
+* Automatic
+* Top left
+* Top right
+* Bottom left
+* Bottom right
+
+
+
+
+
