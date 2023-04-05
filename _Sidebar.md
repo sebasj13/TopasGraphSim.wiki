@@ -10,3 +10,4 @@
 * [[Supported Formats|Supported Formats]]
 * [[Language and Theme|Languane and Theme]]
 * [[Loading Data|Loading Data]]
+* [[Default Settings|Default Settings]]
