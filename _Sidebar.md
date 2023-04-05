@@ -2,7 +2,7 @@
 
 **General**
 
-* [[Home|Welcome to the official TopasGraphSim wiki!]]
+* [[Home|Home]]
 * [[Installation|Installation]]
 * [[Licence|Licence]]
 
