@@ -18,6 +18,10 @@ Under the <b>Data section</b> of the options menu, you will find all included da
 
 The home button resets any changes you made to the dafault view. The arrows let you back and forth between the changes you made. You can use the pan-and-zoom function, as well as zooming to a rectangle. Here, you can also save your graph as an image.
 
+#### <u>Graph limits</u>
+
+Use the two sliders next to the navigation bar to control the left and right graph limit, if you only want to visualize a portion of your data.
+
 #### <u>Adjusting the Grid and Legend</u>
 
 These options are availabe to you in the <b>Data section</b> of the options menu. Use the check box to select or deselect the option, and change the grid size or legend location by selecting the desired value from the adjacent drop-down menu.
